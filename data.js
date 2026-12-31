@@ -273,7 +273,142 @@ const jobsData = [
       "Optimize top 3 lines of Description with target keywords and save to achieve SEO Score 80+."
     ],
     "proofs": "Screenshots of VidIQ SEO Score panel before (low) and after (80+ score)."
-  }
+  },
+{
+    "id": 16,
+    "set": "Set 04",
+    "title": "Job-1: Create and Manage an Ad Campaign for an E-commerce Website",
+    "time": "1 Hour",
+    "uoc": "GU005L4V1 & OUDMO005L4V1 (Create and Manage Ad Campaign)",
+    "tools": "Google Ads, Keyword Planner, Google Analytics (GA4), PPC Spy Tools",
+    "spec_summary": "E-commerce product (clothes/shoes) Google Ads campaign: targeting, keywords, ad copy, conversion tracking, budget & bidding.",
+    "spec_details": "Product Category: Shoes (example)\nCampaign Type: Search (Sales / Website Traffic)\nTarget Location: Bangladesh (or assessor-given area)\nDaily Budget Example: ৳1,000/day\nGoal: Purchase / Add to Cart conversion",
+    "description_bn": "ই-কমার্স ওয়েবসাইটের পণ্য বিক্রি বাড়াতে Google Ads Search Campaign তৈরি, Keyword বাছাই, আকর্ষণীয় Ad Copy লেখা, Conversion Tracking সেটআপ এবং সঠিক Budget ও Bidding Strategy নির্ধারণই এই জবের মূল কাজ। Assessor-কে প্রতিটি ধাপের Screenshot দেখাতে হবে।",
+    "steps": [
+        "প্রস্তুতি: OSH মেনে কম্পিউটার চালু করুন, Desktop-এ নিজের Registration Number ও Full Name দিয়ে Folder তৈরি করুন (যেমন: 123456_Md_Nayan_Chowdhury)। সব Screenshot এই Folder-এ রাখুন।",
+        "Specification Sheet ভালো করে পড়ুন এবং Assessor-এর কাছ থেকে Product, Website URL, Budget ও Target Area জেনে নিন।",
+        "Google Ads (ads.google.com)-এ Sign in করে বাম পাশের মেনু থেকে Campaigns → + Create → New campaign ক্লিক করুন।",
+        "Objective বাছুন: Sales (অথবা Website traffic), তারপর Campaign type: Search নির্বাচন করে Continue দিন।",
+        "Campaign-এর নাম দিন পরিষ্কারভাবে, যেমন: Search_Shoes_Sales_BD_2026। Networks-এ শুধু Google Search Network রাখুন (শুরুতে Display Network বন্ধ রাখলে Budget নষ্ট কম হয়)।",
+        "Locations-এ Target Area দিন (যেমন Bangladesh বা নির্দিষ্ট জেলা), Location options-এ 'Presence: People in or regularly in your targeted locations' বাছুন। Languages: English ও Bengali দিন।",
+        "Budget সেট করুন, যেমন Daily Budget ৳1,000। Bidding Strategy শুরুতে Maximize Clicks (Maximum CPC bid limit দিয়ে, যেমন ৳30), Conversion ডেটা জমলে Maximize Conversions-এ যান।",
+        "Keyword Planner (Tools → Keyword Planner → Discover new keywords)-এ Product-এর Keyword খুঁজুন: 'buy shoes online Bangladesh', 'running shoes price in BD', 'men sports shoes' — Search Volume ও Competition দেখে 10–20টি প্রাসঙ্গিক Keyword বাছুন।",
+        "Ad Group তৈরি করুন পণ্যের ধরন অনুযায়ী, যেমন: Ad Group 1 – Running Shoes, Ad Group 2 – Formal Shoes। প্রতিটি Ad Group-এ মিলিয়ে Keyword বসান (Phrase Match ও Exact Match ব্যবহার করুন, যেমন \"running shoes\" ও [buy running shoes online])।",
+        "Negative Keyword যোগ করুন যাতে অপ্রাসঙ্গিক ক্লিকে টাকা নষ্ট না হয়, যেমন: free, job, repair, second hand।",
+        "Responsive Search Ad তৈরি করুন: Final URL-এ Product Page-এর লিংক দিন। অন্তত 8–10টি Headline (প্রতিটি সর্বোচ্চ 30 অক্ষর) ও 3–4টি Description (সর্বোচ্চ 90 অক্ষর) লিখুন, Keyword Headline-এ রাখুন।",
+        "Ad Assets যোগ করুন: Sitelink (New Arrival, Offer, Contact), Callout (Free Delivery, Cash on Delivery), Call Asset (মোবাইল নম্বর) — এতে Ad বড় ও আকর্ষণীয় দেখায়, CTR বাড়ে।",
+        "Conversion Tracking সেটআপ করুন: Tools → Conversions → + New conversion action → Website → Purchase/Add to Cart ইভেন্ট তৈরি করে Tag (gtag.js / Google Tag Manager) ওয়েবসাইটে বসান এবং Test করুন।",
+        "Campaign Publish করার আগে সব Settings (Budget, Location, Keyword, Ad Copy) আবার যাচাই করুন, তারপর Publish করুন। Google Ads Policy মেনে চলুন — বিভ্রান্তিকর দাবি বা নিষিদ্ধ পণ্যের বিজ্ঞাপন দেবেন না।",
+        "কাজের প্রতিটি ধাপে Screenshot নিন: Campaign Settings, Keyword List, Ad Copy Preview, Budget/Bidding, Conversion Tracking — Folder-এ সাজিয়ে Assessor-কে জমা দিন।"
+    ],
+    "example": "Campaign Structure Example:\nCampaign: Search_Shoes_Sales_BD\n  Ad Group: Running Shoes\n    Keywords: [buy running shoes online], \"running shoes price in bangladesh\"\n    Headlines: Buy Running Shoes Online | Best Price in Bangladesh | Cash on Delivery\n    Description: Shop comfortable running shoes at the best price. Fast delivery all over Bangladesh. Order now!\n  Daily Budget: ৳1,000 | Bidding: Maximize Clicks (Max CPC ৳30)",
+    "proofs": "Screenshots: Campaign creation, Location/Budget/Bidding settings, Keyword Planner list, Ad Group & Keywords, Ad Copy preview, Conversion Tracking setup."
+},
+{
+    "id": 17,
+    "set": "Set 04",
+    "title": "Job-2: Monitor Real-Time Traffic in Google Analytics",
+    "time": "1 Hour",
+    "uoc": "GU005L4V1 & OUDM007L6V1 (Google Webmaster Tool & Google Analytics)",
+    "tools": "Google Analytics (GA4)",
+    "spec_summary": "NSDA website-এর Real-Time traffic: active users, location ও traffic source পর্যবেক্ষণ করে report তৈরি।",
+    "spec_details": "Website: NSDA Website (assessor-given property)\nReport: GA4 Real-Time Overview\nObserve: Active users (last 30 min), Country/City, Traffic source/medium, Top pages",
+    "description_bn": "Google Analytics 4 (GA4)-এর Real-Time Report ব্যবহার করে কোনো ওয়েবসাইটে এই মুহূর্তে কতজন Visitor আছে, তারা কোথা থেকে এসেছে এবং কোন Page দেখছে — তা পর্যবেক্ষণ করে Screenshot ও সংক্ষিপ্ত Report তৈরি করাই এই জবের কাজ।",
+    "steps": [
+        "প্রস্তুতি: OSH মেনে কম্পিউটার চালু করুন, নিজের Registration Number ও নামে Folder তৈরি করুন।",
+        "Browser-এ analytics.google.com খুলে সঠিক Google Account দিয়ে Sign in করুন এবং NSDA Website-এর GA4 Property নির্বাচন করুন (ভুল Property বাছলে ডেটা মিলবে না)।",
+        "বাম পাশের মেনু থেকে Reports → Real-time (Real-time overview) ক্লিক করুন।",
+        "প্রথম কার্ডে দেখুন Users in last 30 minutes — এই মুহূর্তে সক্রিয় ব্যবহারকারীর সংখ্যা নোট করুন। নিজে ওয়েবসাইটটি অন্য Tab-এ খুলে দেখুন সংখ্যা বদলায় কিনা।",
+        "Users by Country / City কার্ডে দেখুন Visitor কোন দেশ ও শহর থেকে এসেছে (যেমন Bangladesh – Dhaka)।",
+        "Users by Session source/medium কার্ডে Traffic Source দেখুন: google/organic, direct/(none), facebook/referral ইত্যাদি।",
+        "Views by Page title and screen class কার্ডে কোন Page সবচেয়ে বেশি দেখা হচ্ছে তা নোট করুন।",
+        "Event count কার্ডে page_view, scroll, click-এর মতো Event ঘটছে কিনা যাচাই করুন — এতে Tracking ঠিকমতো কাজ করছে কিনা বোঝা যায়।",
+        "5–10 মিনিট পর্যবেক্ষণ করে পরিবর্তনগুলো নোট করুন: Active User বাড়ল/কমল কিনা, নতুন Source এলো কিনা।",
+        "Real-Time Report-এর পরিষ্কার Screenshot নিন (Active Users, Location, Source দেখা যায় এমনভাবে)।",
+        "সংক্ষিপ্ত Report লিখুন: মোট Active User, প্রধান দেশ/শহর, প্রধান Traffic Source, জনপ্রিয় Page এবং আপনার পর্যবেক্ষণ/মতামত।",
+        "Screenshot ও Report Folder-এ রেখে Assessor-কে জমা দিন।"
+    ],
+    "example": "Sample Observation Report:\n- Active users (last 30 min): 12\n- Top country/city: Bangladesh – Dhaka (8 users)\n- Top source/medium: google / organic\n- Most viewed page: Home Page\n- Observation: বেশিরভাগ Visitor Google Search থেকে এসেছে, অর্থাৎ SEO থেকে ভালো Traffic আসছে।",
+    "proofs": "Screenshot of GA4 Real-Time report (active users, location, source) + written observation report."
+},
+{
+    "id": 18,
+    "set": "Set 04",
+    "title": "Job-3: Design a Local SEO-Friendly Business Website",
+    "time": "1 Hour",
+    "uoc": "GU005L4V1 & OUDM006L4V1 (Apply Local SEO Techniques)",
+    "tools": "Website Builder / WordPress, Google Maps, SEO Plugin (Rank Math / Yoast)",
+    "spec_summary": "\"Medicine Shop\"-এর Local SEO-optimized website: SEO URL, meta, local keyword, Google Maps, sitemap।",
+    "spec_details": "Business: Medicine Shop (local pharmacy)\nPages: Home, About, Services/Products, Contact (with Google Maps)\nMust: SEO-friendly URL, Meta Title/Description, Local Keywords, Mobile Responsive, Fast Loading, XML Sitemap",
+    "description_bn": "স্থানীয় ব্যবসা \"Medicine Shop\"-এর জন্য এমন ওয়েবসাইট তৈরি করতে হবে যাতে এলাকার মানুষ Google-এ 'medicine shop near me' বা 'pharmacy in [এলাকা]' লিখে খুঁজলে দোকানটি প্রথমে আসে। এজন্য Local Keyword, সঠিক Meta Tag, Google Maps ও Sitemap ব্যবহার জরুরি।",
+    "steps": [
+        "প্রস্তুতি: OSH ও PPE মেনে কম্পিউটার চালু করুন, Desktop-এ Registration Number ও Full Name দিয়ে Folder তৈরি করুন, Specification Sheet পড়ুন ও Assessor-এর কাছ থেকে Resource সংগ্রহ করুন।",
+        "Website Structure পরিকল্পনা করুন: Home, About Us, Our Services (Medicine, Health Products, Home Delivery), Gallery, Contact — প্রতিটি Page-এর উদ্দেশ্য ঠিক করুন।",
+        "WordPress/Website Builder-এ Site তৈরি করে পরিষ্কার, Mobile Responsive ও দ্রুত Load হয় এমন Theme বাছুন।",
+        "SEO-friendly URL ব্যবহার করুন: ছোট, অর্থবহ ও Keyword-সহ, যেমন yourshop.com/medicine-shop-khulna, yourshop.com/contact — সংখ্যা/অর্থহীন URL (/?p=123) এড়িয়ে চলুন। WordPress-এ Settings → Permalinks → Post name নির্বাচন করুন।",
+        "প্রতিটি Page-এ Local Keyword-সহ Meta Title ও Description লিখুন Rank Math/Yoast SEO Plugin দিয়ে (নিচের Example দেখুন)। Title 50–60 অক্ষর, Description 150–160 অক্ষরের মধ্যে রাখুন।",
+        "Heading ঠিকভাবে সাজান: প্রতি Page-এ একটি H1 (Local Keyword-সহ), তারপর H2/H3। ছবিতে Alt Text দিন, যেমন alt=\"medicine shop in khulna\"।",
+        "Home Page-এ ব্যবসার নাম, ঠিকানা, ফোন, খোলার সময় (NAP: Name, Address, Phone) স্পষ্টভাবে দিন — সব জায়গায় একই তথ্য রাখুন।",
+        "Contact Page তৈরি করুন: ঠিকানা, মোবাইল, ইমেইল, Contact Form এবং Google Maps Embed (Google Maps → Share → Embed a map → HTML কপি করে বসান) যাতে ক্রেতা সহজে দোকান খুঁজে পায়।",
+        "Mobile Responsive কিনা পরীক্ষা করুন (Browser ছোট করে/Responsive Mode-এ) এবং ছবি Compress করে Page Speed বাড়ান।",
+        "XML Sitemap তৈরি করুন (Rank Math/Yoast নিজে তৈরি করে: yourshop.com/sitemap_index.xml) এবং Google Search Console-এ Submit করুন।",
+        "সম্ভব হলে LocalBusiness/Pharmacy Schema Markup যোগ করুন — Google-কে ব্যবসার ধরন, ঠিকানা ও সময় বুঝতে সাহায্য করে।",
+        "কাজের সময় Screenshot নিন: Home Page, Meta Title/Description সেটিং, Contact Page ও Map, Sitemap — Website Structure ও SEO Element-সহ Assessor-কে জমা দিন।"
+    ],
+    "example": "Meta Example:\nTitle: Medicine Shop in Khulna | Trusted Pharmacy Near You\nDescription: Looking for a reliable medicine shop in Khulna? We provide genuine medicine, health products & fast home delivery. Call now!\nURL: yourshop.com/medicine-shop-khulna\nH1: Best Medicine Shop in Khulna\nSitemap: yourshop.com/sitemap_index.xml",
+    "proofs": "Screenshots: website home page, SEO meta settings, contact page with Google Maps, XML sitemap, mobile view."
+},
+{
+    "id": 19,
+    "set": "Set 04",
+    "title": "Job-4: Design an Email Newsletter for Customer Engagement",
+    "time": "50 Minutes",
+    "uoc": "OULGE008L5V1 (Interpret and Practice Email Marketing)",
+    "tools": "Mailchimp / ConvertKit / HubSpot",
+    "spec_summary": "Monthly newsletter design: header with logo, main content, CTA, footer with contact & social links।",
+    "spec_details": "Type: Monthly Customer Newsletter\nSections: Header (logo + brand), Main Content (updates, featured products, tips), CTA button, Footer (contact + social media)\nSubmit: Screenshots + newsletter draft",
+    "description_bn": "ক্রেতাদের সঙ্গে নিয়মিত যোগাযোগ রাখতে প্রতি মাসে একটি আকর্ষণীয় Email Newsletter পাঠানো হয়। এই জবে Mailchimp/HubSpot-এর মতো Tool দিয়ে Header, Main Content, CTA ও Footer-সহ একটি পেশাদার Newsletter ডিজাইন করতে হবে।",
+    "steps": [
+        "প্রস্তুতি: OSH ও PPE মেনে কম্পিউটার চালু করুন, Electricity ও Internet Connection যাচাই করুন।",
+        "Mailchimp (mailchimp.com)-এ Sign in করে Create → Email → Regular নির্বাচন করুন, Campaign-এর নাম দিন, যেমন: Monthly Newsletter – January 2026।",
+        "To (Audience/List), From (নাম ও ইমেইল) এবং Subject Line লিখুন — Subject আকর্ষণীয় ও ছোট রাখুন, যেমন: 'January Offers & Health Tips Just for You!' Preview Text-ও দিন।",
+        "Design Email-এ গিয়ে একটি পরিষ্কার Template বাছুন অথবা Blank থেকে তৈরি করুন।",
+        "Header সাজান: উপরে Brand Logo ও ব্যবসার নাম, Brand Color ব্যবহার করুন যাতে দেখেই চেনা যায়।",
+        "Main Content লিখুন তিন ভাগে: (১) New Updates — নতুন খবর/অফার, (২) Featured Products — ছবিসহ 2–3টি পণ্য ও দাম, (৩) Useful Tips — ক্রেতার কাজে লাগে এমন ছোট টিপস। লেখা ছোট অনুচ্ছেদে, ছবি Compress করে বসান।",
+        "Call-to-Action (CTA) Button বসান স্পষ্ট লেখা দিয়ে, যেমন 'Shop Now', 'Visit Our Website', 'Order on WhatsApp' — Button-এ ওয়েবসাইটের সঠিক Link দিন।",
+        "Footer তৈরি করুন: ব্যবসার ঠিকানা, মোবাইল, ইমেইল, Facebook/YouTube/LinkedIn-এর Social Media Link এবং অবশ্যই Unsubscribe Link (আইনগত ও পেশাদার নিয়ম)।",
+        "Mobile Preview দেখুন — বেশিরভাগ মানুষ মোবাইলে ইমেইল পড়ে, তাই লেখা ও Button মোবাইলে ঠিক দেখাচ্ছে কিনা যাচাই করুন।",
+        "Send Test Email দিয়ে নিজের ইমেইলে পাঠিয়ে পরীক্ষা করুন: ছবি, Link ও Button কাজ করছে কিনা।",
+        "Newsletter Save করে Draft রাখুন, Design ও Preview-এর Screenshot নিন এবং Assessor-কে জমা দিন।"
+    ],
+    "example": "Newsletter Structure Example:\nSubject: January Special Offers Are Here!\nHeader: [Logo] Medicine Shop – Your Trusted Pharmacy\nMain: New Year Health Offer – up to 15% discount on health products...\nFeatured: Vitamin C, Digital BP Machine, Hand Sanitizer\nTip: শীতকালে পর্যাপ্ত পানি পান করুন ও ভিটামিন-সমৃদ্ধ খাবার খান।\nCTA Button: Shop Now → yourshop.com\nFooter: Address, Phone, Facebook/YouTube link, Unsubscribe",
+    "proofs": "Screenshots of newsletter design (header, content, CTA, footer), mobile preview, and saved draft."
+},
+{
+    "id": 20,
+    "set": "Set 04",
+    "title": "Job-5: Grant Access and Manage YouTube Channel Permissions",
+    "time": "40 Minutes",
+    "uoc": "GU005L4V1 & OUDM009L4V1 (Apply Video Marketing)",
+    "tools": "YouTube Studio, Google Account, Browser",
+    "spec_summary": "YouTube Studio-তে নতুন Manager/Editor যোগ করে role ও permission দেওয়া, invitation status যাচাই।",
+    "spec_details": "Task: Add a new Manager/Editor to the channel\nVerify: Invitation sent & role status\nSubmit: Before & after screenshots of access sharing",
+    "description_bn": "YouTube Channel একা না চালিয়ে দলের সদস্যদের নিরাপদে কাজের সুযোগ দিতে Channel Permission ব্যবহার করা হয়। Password না দিয়েই Manager/Editor Role দিয়ে অন্যকে Video Upload, Edit বা Manage করার অধিকার দেওয়া যায়। এই জবে সঠিক Role দিয়ে Invitation পাঠানো ও Status যাচাই করতে হবে।",
+    "steps": [
+        "প্রস্তুতি: OSH ও PPE মেনে কম্পিউটার চালু করুন। কাজ শুরুর আগে Channel-এর বর্তমান Permission তালিকার Screenshot নিন (Before Screenshot)।",
+        "Browser-এ studio.youtube.com খুলে Channel Owner-এর Google Account দিয়ে Sign in করুন। সঠিক Channel নির্বাচিত আছে কিনা যাচাই করুন।",
+        "বাম পাশের নিচের দিকে Settings (⚙️) ক্লিক করুন, তারপর Permissions অপশনে যান। (Brand Account হলে Google Account-এর Brand Account Permissions থেকেও করা যায়।)",
+        "Invite / + বাটনে ক্লিক করে যাকে Access দেবেন তার Email Address লিখুন।",
+        "সঠিক Role বাছুন: Manager (Channel-এর প্রায় সব কাজ, Permission পরিচালনাসহ), Editor (Video Upload/Edit/Delete, Analytics দেখা), Editor (Limited) বা Viewer (শুধু Analytics)। কাজের প্রয়োজন অনুযায়ী সবচেয়ে কম ক্ষমতার Role দেওয়াই নিরাপদ।",
+        "Save / Invite পাঠান। আমন্ত্রিত ব্যক্তি ইমেইলে Invitation পাবেন, তাকে Accept করতে হবে — Accept না করা পর্যন্ত Access চালু হবে না।",
+        "Permissions তালিকায় ফিরে গিয়ে নতুন ব্যবহারকারীর নাম, Role এবং Invitation Status (Invited/Pending বা Active) যাচাই করুন।",
+        "After Screenshot নিন যাতে নতুন Manager/Editor ও তার Role স্পষ্ট দেখা যায়।",
+        "Before ও After Screenshot এবং Access Sharing-এর Confirmation Assessor-কে জমা দিন।",
+        "নিরাপত্তা টিপস: কাউকে Channel-এর Password দেবেন না, অপ্রয়োজনীয় হলে Permission সরিয়ে দিন (Permissions → Remove), Owner Role কাউকে দেবেন না।"
+    ],
+    "example": "Role Guide:\nManager – সবকিছু Manage করতে পারে (Permission দেওয়াসহ), শুধু বিশ্বস্ত ব্যক্তিকে দিন।\nEditor – Video Upload, Edit, Delete ও Analytics দেখতে পারে।\nViewer – শুধু Analytics/Report দেখতে পারে।\nসাধারণ Team Member-এর জন্য Editor Role-ই যথেষ্ট।",
+    "proofs": "Before & after screenshots of YouTube Studio Permissions page showing new Manager/Editor, role and invitation status."
+}
 ];
 const questionsData = [
   {
