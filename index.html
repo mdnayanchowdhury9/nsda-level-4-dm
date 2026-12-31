@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NSDA Level 4 Digital Marketing - Complete Interactive E-Book</title>
-<meta name="description" content="NSDA Level 4 Digital Marketing for Freelancing: 250 competency questions with English answers and Bengali explanations, plus 15 practical assessment job solutions step by step.">
+<meta name="description" content="NSDA Level 4 Digital Marketing for Freelancing: 250 competency questions with English answers and Bengali explanations, plus 30 practical assessment job solutions step by step.">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--primary:#1b365d;--primary2:#2563eb;--secondary:#cc5500;--accent:#008080;--bg:#f4f7fa;--card:#fff;--text:#222;--muted:#666;--border:#e0e0e0;--shadow:0 4px 15px rgba(0,0,0,.06)}
@@ -123,15 +123,15 @@ footer p{margin:5px 0}
  <p>২৫০টি Competency প্রশ্নের English Exam Answer ও বাংলা ব্যাখ্যা, আর ১৫টি Practical Job-এর ধাপে ধাপে বিস্তারিত সমাধান — সব এক জায়গায়।</p></div>
  <div class="stats">
   <div class="stat"><b>250</b><span>Questions</span></div>
-  <div class="stat"><b>15</b><span>Practical Jobs</span></div>
-  <div class="stat"><b>3</b><span>Job Sets</span></div>
+  <div class="stat"><b>30</b><span>Practical Jobs</span></div>
+  <div class="stat"><b>6</b><span>Job Sets</span></div>
  </div>
 </div></section>
 
 <div class="main-container">
  <div class="nav-tabs">
   <button class="tab-btn active" onclick="switchMainTab('qna')">📚 250 Competency Questions &amp; English Answers</button>
-  <button class="tab-btn jobs-tab" onclick="switchMainTab('jobs')">🛠️ 15 Practical Assessment Jobs (Set 01 - Set 03)</button>
+  <button class="tab-btn jobs-tab" onclick="switchMainTab('jobs')">🛠️ 30 Practical Assessment Jobs (Set 01 - Set 06)</button>
  </div>
  <div id="qnaFilterContainer" class="filter-pills">
   <span class="pill active" onclick="filterPart('all',this)">All (250 Questions)</span>
@@ -142,10 +142,13 @@ footer p{margin:5px 0}
   <span class="pill" onclick="filterPart('Part 5',this)">Part 5: Schema &amp; B2B Leads (Q201-250)</span>
  </div>
  <div id="jobsFilterContainer" class="filter-pills" style="display:none">
-  <span class="pill active" onclick="filterJobSet('all',this)">All 15 Jobs</span>
+  <span class="pill active" onclick="filterJobSet('all',this)">All 30 Jobs</span>
   <span class="pill" onclick="filterJobSet('Set 01',this)">Set 01 (Job 1-5)</span>
   <span class="pill" onclick="filterJobSet('Set 02',this)">Set 02 (Job 6-10)</span>
   <span class="pill" onclick="filterJobSet('Set 03',this)">Set 03 (Job 11-15)</span>
+  <span class="pill" onclick="filterJobSet('Set 04',this)">Set 04 Practice (Job 16-20)</span>
+  <span class="pill" onclick="filterJobSet('Set 05',this)">Set 05 Practice (Job 21-25)</span>
+  <span class="pill" onclick="filterJobSet('Set 06',this)">Set 06 Practice (Job 26-30)</span>
  </div>
  <div class="cards-grid" id="cardsGrid"></div>
 </div>
@@ -222,7 +225,7 @@ function filterCards(){
  }else{
   jobsData.filter(j=>(currentJobSet==='all'||j.set===currentJobSet)&&
    (j.title.toLowerCase().includes(query)||j.uoc.toLowerCase().includes(query)||
-    j.tools.toLowerCase().includes(query)||(j.spec_summary||'').toLowerCase().includes(query)))
+    j.tools.toLowerCase().includes(query)||(j.spec_summary||'').toLowerCase().includes(query)||(j.description_en||'').toLowerCase().includes(query)||(j.description_bn||'').includes(query)))
   .forEach(j=>{
    const card=document.createElement('div');card.className='card';
    card.innerHTML=`<div>
@@ -248,7 +251,8 @@ function openJobModal(jobId){
    <span class="chip">⏱️ Time: ${esc(job.time)}</span>
    <span class="chip">🛠️ Tools: ${esc(job.tools)}</span>
   </div>
-  ${job.description_bn?`<div class="section-box"><h4>💡 কাজের বিবরণ (বাংলায়)</h4><p>${esc(job.description_bn)}</p></div>`:''}
+  ${job.description_en?`<div class="section-box"><h4>📝 Job Description (English)</h4><p>${esc(job.description_en)}</p></div>`:''}
+  ${job.description_bn?`<div class="section-box"><h4>💡 কাজের বিবরণ (বাংলা সংস্করণ)</h4><p>${esc(job.description_bn)}</p></div>`:''}
   <div class="section-box"><h4>📋 Specification Sheet Details</h4><p>${esc(job.spec_details)}</p></div>
   <h4 class="steps-title">🛠️ Step-by-Step Solution &amp; Assessment Procedure</h4>
   <ol class="steps">${job.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
