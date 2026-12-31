@@ -12,17 +12,19 @@ body.dark-mode{--bg:#0f172a;--card:#1e293b;--text:#f1f5f9;--muted:#94a3b8;--bord
 *{box-sizing:border-box}
 html,body{max-width:100%;overflow-x:clip}
 body{font-family:'Hind Siliguri','Inter',sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.65;transition:background .3s,color .3s}
-header{background:linear-gradient(120deg,#12263f,#1b365d 55%,#0f766e);color:#fff;padding:26px 30px 22px;box-shadow:0 6px 18px rgba(0,0,0,.2);position:sticky;top:0;z-index:1000}
-.header-container{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+header{background:linear-gradient(120deg,#12263f,#1b365d 55%,#0f766e);color:#fff;padding:13px 24px;box-shadow:0 6px 18px rgba(0,0,0,.2);position:sticky;top:0;z-index:1000}
+.header-container{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:12px;position:relative}
 .brand{display:flex;align-items:center;gap:14px;min-width:0}
-.logo-mark{width:52px;height:52px;flex:0 0 52px;border-radius:14px;background:linear-gradient(135deg,#f97316,#cc5500);display:flex;align-items:center;justify-content:center;font-family:Inter;font-weight:800;font-size:1.05rem;box-shadow:0 6px 16px rgba(0,0,0,.3)}
-.brand-title{font-size:1.45rem;font-weight:700;margin:0;line-height:1.25}
-.brand-sub{font-size:.88rem;color:#bfdbfe;margin:2px 0 0}
-.brand-title span{color:#fdba74;font-size:.78rem;background:rgba(255,255,255,.14);padding:2px 10px;border-radius:12px;vertical-align:middle;white-space:nowrap}
-.header-actions{display:flex;align-items:center;gap:12px;flex:1 1 auto;min-width:0;justify-content:flex-end}
-.search-box{position:relative;flex:1 1 280px;min-width:0;max-width:420px}
-.search-box input{width:100%;padding:11px 16px 11px 40px;border-radius:25px;border:1px solid rgba(255,255,255,.35);outline:none;font-size:.95rem;background:rgba(255,255,255,.96)}
-.search-box::before{content:"🔍";position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:.9rem}
+.logo-mark{width:44px;height:44px;flex:0 0 44px;border-radius:14px;background:linear-gradient(135deg,#f97316,#cc5500);display:flex;align-items:center;justify-content:center;font-family:Inter;font-weight:800;font-size:1.05rem;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+.brand-title{font-size:1.22rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700;margin:0;line-height:1.25}
+.brand-sub{font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#bfdbfe;margin:2px 0 0}
+ .header-actions{display:flex;align-items:center;gap:10px;flex:0 1 auto;min-width:0;justify-content:flex-end}
+.search-icon-btn{width:42px;height:42px;flex:0 0 42px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,transform .2s}
+.search-icon-btn:hover{background:rgba(255,255,255,.28);transform:scale(1.06)}
+.search-box{position:relative;width:0;opacity:0;overflow:hidden;transition:width .35s ease,opacity .3s ease}
+.search-box.open{width:min(380px,52vw);opacity:1;overflow:visible}
+.search-box input{width:100%;padding:10px 38px 10px 16px;border-radius:25px;border:1px solid rgba(255,255,255,.35);outline:none;font-size:.95rem;background:rgba(255,255,255,.97);font-family:inherit}
+.search-close{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:28px;height:28px;border:none;border-radius:50%;background:rgba(27,54,93,.1);color:#1b365d;cursor:pointer;font-size:1rem;line-height:1;display:flex;align-items:center;justify-content:center}
 .hero{max-width:1200px;margin:22px auto 0;padding:0 20px}
 .hero-inner{background:linear-gradient(120deg,rgba(37,99,235,.12),rgba(204,85,0,.10));border:1px solid var(--border);border-radius:16px;padding:20px 24px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
 .hero h2{margin:0 0 4px;font-size:1.25rem;color:var(--primary)}
@@ -77,6 +79,35 @@ ol.steps li::before{content:counter(step);position:absolute;left:14px;top:12px;w
 .example-box h4{color:#7dd3fc;margin:0 0 8px;font-family:'Hind Siliguri'}
 .proof-box{background:#e0f2fe;border-left:4px solid #0284c7;color:#0c4a6e;padding:12px 16px;border-radius:8px;margin-top:16px}
 body.dark-mode .proof-box{background:rgba(2,132,199,.18);color:#bae6fd}
+
+.assess-panel{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;box-shadow:var(--shadow);max-width:860px;margin:0 auto}
+.assess-panel h3{margin:0 0 6px;color:var(--primary);font-size:1.25rem}
+body.dark-mode .assess-panel h3{color:#38bdf8}
+.assess-opts{display:flex;flex-wrap:wrap;gap:14px;margin:16px 0}
+.assess-opts label{font-weight:600;font-size:.9rem;display:flex;flex-direction:column;gap:6px}
+.assess-opts select{padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:.95rem}
+.btn-primary{background:linear-gradient(135deg,var(--primary2),var(--accent));color:#fff;border:none;padding:12px 26px;border-radius:24px;cursor:pointer;font-weight:700;font-size:1rem;font-family:inherit}
+.btn-primary:hover{filter:brightness(1.1)}
+.btn-ghost{background:var(--card);border:1px solid var(--border);color:var(--text);padding:11px 20px;border-radius:24px;cursor:pointer;font-weight:600;font-family:inherit}
+.assess-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.assess-timer{font-family:Inter;font-weight:800;font-size:1.15rem;color:var(--secondary);background:rgba(204,85,0,.1);padding:6px 16px;border-radius:20px}
+.assess-timer.low{color:#dc2626;background:rgba(220,38,38,.12)}
+.progress{height:10px;background:var(--border);border-radius:6px;overflow:hidden;margin-bottom:18px}
+.progress>div{height:100%;background:linear-gradient(90deg,var(--primary2),var(--accent));border-radius:6px;transition:width .3s}
+.assess-q{font-size:1.15rem;font-weight:700;color:var(--primary);margin:6px 0 4px;line-height:1.45}
+body.dark-mode .assess-q{color:#38bdf8}
+.assess-textarea{width:100%;min-height:110px;padding:14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:1rem;resize:vertical;margin:12px 0}
+.mcq-opt{display:block;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--border);color:var(--text);border-radius:12px;padding:13px 16px;margin:10px 0;cursor:pointer;font-family:inherit;font-size:.96rem;line-height:1.5}
+.mcq-opt:hover{border-color:var(--primary2)}
+.mcq-opt.selected{border-color:var(--primary2);background:rgba(37,99,235,.1)}
+.mcq-opt.correct{border-color:#16a34a;background:rgba(22,163,74,.13)}
+.mcq-opt.wrong{border-color:#dc2626;background:rgba(220,38,38,.1)}
+.assess-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn-mark-ok{background:#16a34a;color:#fff;border:none;padding:11px 22px;border-radius:24px;cursor:pointer;font-weight:700;font-family:inherit}
+.btn-mark-no{background:#dc2626;color:#fff;border:none;padding:11px 22px;border-radius:24px;cursor:pointer;font-weight:700;font-family:inherit}
+.score-circle{width:150px;height:150px;border-radius:50%;margin:14px auto;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--primary2),var(--accent));color:#fff}
+.score-circle b{font-size:2.1rem;font-family:Inter;line-height:1}
+.review-item{border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin:10px 0;text-align:left}
 footer{background:linear-gradient(120deg,#12263f,#1b365d);color:#fff;text-align:center;padding:28px 20px 90px;margin-top:50px;border-top:4px solid var(--secondary)}
 footer p{margin:5px 0}
 .floating{position:fixed;right:18px;bottom:18px;z-index:1500;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
@@ -89,12 +120,13 @@ footer p{margin:5px 0}
 .float-wrap:hover .float-label{opacity:1}
 @media(max-width:768px){
  .cards-grid{grid-template-columns:1fr}
- header{padding:16px}
- .header-container{flex-direction:column;align-items:stretch}
- .brand-title{font-size:1.15rem}
- .logo-mark{width:44px;height:44px;flex-basis:44px}
- .header-actions{width:100%}
- .search-box{flex:1 1 auto;max-width:none}
+ header{padding:10px 14px}
+ .brand-title{font-size:1.02rem}
+ .brand-sub{font-size:.74rem}
+ .logo-mark{width:40px;height:40px;flex-basis:40px;font-size:.92rem}
+ .search-box.open{position:absolute;top:calc(100% + 10px);right:0;left:0;width:auto;z-index:1001}
+ .search-box.open input{box-shadow:0 10px 26px rgba(0,0,0,.3)}
+ .assess-panel{padding:18px 14px}
  .main-container,.hero{padding:0 14px}
  .modal-content{padding:22px 16px}
  .floating{right:14px;bottom:14px}
@@ -108,31 +140,38 @@ footer p{margin:5px 0}
   <div class="brand">
    <div class="logo-mark">DM</div>
    <div>
-    <h1 class="brand-title">NSDA Level 4 Digital Marketing <span>Interactive Master E-Book</span></h1>
-    <p class="brand-sub">Digital Marketing for Freelancing • প্রশ্ন, উত্তর ও Practical Job Solution একসাথে</p>
+    <h1 class="brand-title">NSDA Level 4 Digital Marketing</h1>
+    <p class="brand-sub">Digital Marketing for Freelancing</p>
    </div>
   </div>
   <div class="header-actions">
-   <div class="search-box"><input type="text" id="searchInput" placeholder="Search questions, answers, jobs, terms..." onkeyup="filterCards()"></div>
+   <div class="search-box" id="searchBox"><input type="text" id="searchInput" placeholder="Search questions, answers, jobs..." oninput="filterCards()" aria-label="Search"><button class="search-close" onclick="closeSearch()" aria-label="Close search">&times;</button></div>
+   <button class="search-icon-btn" id="searchIconBtn" onclick="toggleSearch()" aria-label="Open search" title="Search">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><line x1="16" y1="16" x2="21.5" y2="21.5"/></svg>
+   </button>
   </div>
  </div>
 </header>
 
 <section class="hero"><div class="hero-inner">
  <div><h2>📖 Assessment প্রস্তুতির সম্পূর্ণ গাইড</h2>
- <p>২৫০টি Competency প্রশ্নের English Exam Answer ও বাংলা ব্যাখ্যা, আর ১৫টি Practical Job-এর ধাপে ধাপে বিস্তারিত সমাধান — সব এক জায়গায়।</p></div>
+ <p>২৫০টি Competency প্রশ্নের English Exam Answer ও বাংলা ব্যাখ্যা, আর ৩০টি Practical Job-এর ধাপে ধাপে বিস্তারিত সমাধান — সব এক জায়গায়।</p></div>
+ <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+ <button class="btn-primary" onclick="switchMainTab('assess')">🎯 Sample Assessment দিন</button>
  <div class="stats">
   <div class="stat"><b>250</b><span>Questions</span></div>
   <div class="stat"><b>30</b><span>Practical Jobs</span></div>
   <div class="stat"><b>6</b><span>Job Sets</span></div>
- </div>
+ </div></div>
 </div></section>
 
 <div class="main-container">
  <div class="nav-tabs">
   <button class="tab-btn active" onclick="switchMainTab('qna')">📚 250 Competency Questions &amp; English Answers</button>
   <button class="tab-btn jobs-tab" onclick="switchMainTab('jobs')">🛠️ 30 Practical Assessment Jobs (Set 01 - Set 06)</button>
+  <button class="tab-btn" onclick="switchMainTab('assess')">🎯 Sample Assessment</button>
  </div>
+ <div id="assessContainer" style="display:none"></div>
  <div id="qnaFilterContainer" class="filter-pills">
   <span class="pill active" onclick="filterPart('all',this)">All (250 Questions)</span>
   <span class="pill" onclick="filterPart('Part 1',this)">Part 1: SEO &amp; GA4 (Q1-50)</span>
@@ -179,15 +218,30 @@ let currentTab='qna',currentPart='all',currentJobSet='all';
 function init(){filterCards();}
 function switchMainTab(tab){
  currentTab=tab;
- document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
- if(tab==='qna'){document.querySelectorAll('.tab-btn')[0].classList.add('active');
-  document.getElementById('qnaFilterContainer').style.display='flex';
-  document.getElementById('jobsFilterContainer').style.display='none';
- }else{document.querySelectorAll('.tab-btn')[1].classList.add('active');
-  document.getElementById('qnaFilterContainer').style.display='none';
-  document.getElementById('jobsFilterContainer').style.display='flex';}
- filterCards();
+ const btns=document.querySelectorAll('.tab-btn');
+ btns.forEach(b=>b.classList.remove('active'));
+ document.getElementById('qnaFilterContainer').style.display=tab==='qna'?'flex':'none';
+ document.getElementById('jobsFilterContainer').style.display=tab==='jobs'?'flex':'none';
+ document.getElementById('assessContainer').style.display=tab==='assess'?'block':'none';
+ document.getElementById('cardsGrid').style.display=tab==='assess'?'none':'grid';
+ btns[tab==='qna'?0:tab==='jobs'?1:2].classList.add('active');
+ if(tab==='assess'){if(!assessState)renderAssessSetup();}
+ else filterCards();
 }
+/* ---- expanding search ---- */
+function toggleSearch(){
+ const box=document.getElementById('searchBox');
+ if(box.classList.contains('open')){closeSearch();return;}
+ box.classList.add('open');
+ setTimeout(()=>document.getElementById('searchInput').focus(),120);
+}
+function closeSearch(){
+ document.getElementById('searchBox').classList.remove('open');
+}
+document.addEventListener('click',e=>{
+ const box=document.getElementById('searchBox');
+ if(box.classList.contains('open')&&!e.target.closest('.header-actions'))closeSearch();
+});
 function filterPart(part,el){currentPart=part;
  document.querySelectorAll('#qnaFilterContainer .pill').forEach(p=>p.classList.remove('active'));
  el.classList.add('active');filterCards();}
@@ -268,7 +322,169 @@ function openJobModal(jobId){
 }
 function closeModal(){document.getElementById('jobModal').style.display='none';}
 document.getElementById('jobModal').addEventListener('click',e=>{if(e.target.id==='jobModal')closeModal();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeSearch();}});
+
+/* ---- Sample Assessment ---- */
+let assessState=null,assessTimer=null;
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function renderAssessSetup(){
+ document.getElementById('assessContainer').innerHTML=`
+ <div class="assess-panel">
+  <h3>🎯 Sample Assessment (মক পরীক্ষা)</h3>
+  <p style="color:var(--muted);margin:0">আসল NSDA Assessment-এর মতো করে সময় ধরে পরীক্ষা দিন। ২৫০ প্রশ্ন থেকে Random প্রশ্ন আসবে। শেষে Score ও সঠিক উত্তরসহ Review পাবেন।</p>
+  <div class="assess-opts">
+   <label>পরীক্ষার ধরন
+    <select id="assessMode">
+     <option value="written">✍️ Written (নিজে উত্তর লিখে যাচাই)</option>
+     <option value="mcq">🔘 MCQ (অপশন থেকে বেছে নিন)</option>
+    </select></label>
+   <label>প্রশ্নের সংখ্যা
+    <select id="assessCount"><option>10</option><option selected>20</option><option>30</option><option>50</option></select></label>
+   <label>কোন Part থেকে
+    <select id="assessPart">
+     <option value="all">সব Part (Q1-250)</option>
+     <option value="Part 1">Part 1: SEO & GA4</option>
+     <option value="Part 2">Part 2: Google Ads & Local SEO</option>
+     <option value="Part 3">Part 3: SMM & YouTube SEO</option>
+     <option value="Part 4">Part 4: Email & Workplace OSH</option>
+     <option value="Part 5">Part 5: Schema & B2B Leads</option>
+    </select></label>
+  </div>
+  <p style="color:var(--muted);font-size:.9rem">⏱️ সময়: প্রতি প্রশ্নে ১.৫ মিনিট (যেমন ২০ প্রশ্ন = ৩০ মিনিট)। সময় শেষ হলে পরীক্ষা নিজে নিজে জমা হয়ে যাবে।</p>
+  <button class="btn-primary" onclick="startAssess()">▶️ পরীক্ষা শুরু করুন</button>
+ </div>`;
+}
+function startAssess(){
+ const mode=document.getElementById('assessMode').value;
+ const count=parseInt(document.getElementById('assessCount').value,10);
+ const part=document.getElementById('assessPart').value;
+ let pool=questionsData.filter(q=>part==='all'||q.part===part);
+ const picked=shuffle(pool).slice(0,Math.min(count,pool.length));
+ assessState={mode:mode,idx:0,score:0,secondsLeft:picked.length*90,
+  items:picked.map(q=>{
+   let options=null;
+   if(mode==='mcq'){
+    const others=shuffle(questionsData.filter(x=>x.part===q.part&&x.id!==q.id&&x.ans_en!==q.ans_en)).slice(0,3);
+    options=shuffle([q.ans_en].concat(others.map(x=>x.ans_en)));
+   }
+   return {q:q,options:options,userAnswer:'',selected:null,result:null,revealed:false};
+  })};
+ clearInterval(assessTimer);
+ assessTimer=setInterval(()=>{
+  if(!assessState)return;
+  assessState.secondsLeft--;
+  const t=document.getElementById('assessTimer');
+  if(t){t.textContent='⏱️ '+fmtTime(assessState.secondsLeft);t.classList.toggle('low',assessState.secondsLeft<=60);}
+  if(assessState.secondsLeft<=0)finishAssess(true);
+ },1000);
+ renderAssessQuestion();
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function fmtTime(sec){sec=Math.max(0,sec);return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');}
+function renderAssessQuestion(){
+ const st=assessState,item=st.items[st.idx],q=item.q,total=st.items.length;
+ let body='';
+ if(st.mode==='mcq'){
+  body=item.options.map((o,i)=>{
+   let cls='mcq-opt';
+   if(item.revealed){if(o===q.ans_en)cls+=' correct';else if(item.selected===o)cls+=' wrong';}
+   else if(item.selected===o)cls+=' selected';
+   return `<button class="${cls}" ${item.revealed?'disabled':''} onclick="selectMcq(${i})"><strong>${'ABCD'[i]}.</strong> ${esc(o)}</button>`;
+  }).join('');
+ }else{
+  body=`<textarea class="assess-textarea" id="assessAnswer" placeholder="এখানে English-এ উত্তর লিখুন (মনে মনে বললেও চলবে)..." ${item.revealed?'disabled':''}>${esc(item.userAnswer)}</textarea>`;
+  if(item.revealed)body+=`
+   <div class="exam-answer-box"><div class="exam-answer-title">📝 Model Answer:</div><div class="exam-answer-text">${esc(q.ans_en)}</div></div>
+   <div class="bangla-exp-box"><div class="bangla-exp-title">💡 বাংলা ব্যাখ্যা:</div><div class="bangla-exp-text">${esc(q.ans_bn)}</div></div>`;
+ }
+ let actions='';
+ if(st.mode==='mcq'){
+  actions=item.revealed
+   ?`<button class="btn-primary" onclick="nextAssess()">${st.idx+1>=total?'🏁 ফলাফল দেখুন':'পরের প্রশ্ন ➡️'}</button>`
+   :`<button class="btn-primary" onclick="checkMcq()" ${item.selected===null?'disabled style="opacity:.5"':''}>✔️ উত্তর যাচাই</button>
+     <button class="btn-ghost" onclick="skipAssess()">Skip ⏭️</button>`;
+ }else{
+  actions=!item.revealed
+   ?`<button class="btn-primary" onclick="revealWritten()">👁️ Model Answer দেখুন</button>
+     <button class="btn-ghost" onclick="skipAssess()">Skip ⏭️</button>`
+   :`<span style="font-weight:700;align-self:center">আপনার উত্তর মিলেছে?</span>
+     <button class="btn-mark-ok" onclick="markWritten(true)">✓ পেরেছি</button>
+     <button class="btn-mark-no" onclick="markWritten(false)">✗ পারিনি</button>`;
+ }
+ document.getElementById('assessContainer').innerHTML=`
+ <div class="assess-panel">
+  <div class="assess-top">
+   <strong>প্রশ্ন ${st.idx+1} / ${total}</strong>
+   <span class="chip">${esc(q.part)} | Q-${q.id} | ${esc(q.category)}</span>
+   <span class="assess-timer" id="assessTimer">⏱️ ${fmtTime(st.secondsLeft)}</span>
+  </div>
+  <div class="progress"><div style="width:${Math.round(st.idx/total*100)}%"></div></div>
+  <p class="assess-q">${esc(q.q_en)}</p>
+  <p style="color:var(--muted);margin:0"><strong>বাংলা:</strong> ${esc(q.q_bn)}</p>
+  ${body}
+  <div class="assess-actions">${actions}
+   <button class="btn-ghost" style="margin-left:auto" onclick="if(confirm('পরীক্ষা শেষ করে ফলাফল দেখবেন?'))finishAssess(false)">🏁 এখনই জমা দিন</button>
+  </div>
+ </div>`;
+}
+function selectMcq(i){assessState.items[assessState.idx].selected=assessState.items[assessState.idx].options[i];renderAssessQuestion();}
+function checkMcq(){
+ const item=assessState.items[assessState.idx];
+ item.revealed=true;
+ item.result=item.selected===item.q.ans_en;
+ if(item.result)assessState.score++;
+ renderAssessQuestion();
+}
+function revealWritten(){
+ const item=assessState.items[assessState.idx];
+ const ta=document.getElementById('assessAnswer');
+ if(ta)item.userAnswer=ta.value;
+ item.revealed=true;renderAssessQuestion();
+}
+function markWritten(ok){
+ const item=assessState.items[assessState.idx];
+ item.result=ok;if(ok)assessState.score++;
+ nextAssess();
+}
+function skipAssess(){
+ const item=assessState.items[assessState.idx];
+ if(assessState.mode==='written'){const ta=document.getElementById('assessAnswer');if(ta)item.userAnswer=ta.value;}
+ item.result=false;nextAssess();
+}
+function nextAssess(){
+ if(assessState.idx+1>=assessState.items.length)finishAssess(false);
+ else{assessState.idx++;renderAssessQuestion();window.scrollTo({top:0,behavior:'smooth'});}
+}
+function finishAssess(timeUp){
+ clearInterval(assessTimer);
+ const st=assessState,total=st.items.length;
+ const pct=total?Math.round(st.score/total*100):0;
+ const msg=pct>=80?'🏆 অসাধারণ! Assessment-এর জন্য আপনি প্রস্তুত।':pct>=60?'👍 ভালো! আরেকটু অনুশীলন করলেই নিশ্চিত পাস।':pct>=40?'📚 মোটামুটি। নিচের ভুলগুলো পড়ে আবার চেষ্টা করুন।':'💪 হাল ছাড়বেন না — উত্তরগুলো পড়ে আবার পরীক্ষা দিন।';
+ const review=st.items.map((item,i)=>`
+  <div class="review-item">
+   <div class="card-tag">${item.result?'✅ সঠিক':'❌ ভুল / বাদ'} | ${esc(item.q.part)} Q-${item.q.id}</div>
+   <p style="font-weight:700;margin:4px 0">${i+1}. ${esc(item.q.q_en)}</p>
+   ${item.userAnswer?`<p style="margin:4px 0;color:var(--muted)"><strong>আপনার উত্তর:</strong> ${esc(item.userAnswer)}</p>`:''}
+   ${st.mode==='mcq'&&item.selected&&!item.result?`<p style="margin:4px 0;color:#dc2626"><strong>আপনার বাছাই:</strong> ${esc(item.selected)}</p>`:''}
+   <div class="exam-answer-box"><div class="exam-answer-title">📝 Model Answer:</div><div class="exam-answer-text">${esc(item.q.ans_en)}</div></div>
+   <div class="bangla-exp-box"><div class="bangla-exp-title">💡 বাংলা:</div><div class="bangla-exp-text">${esc(item.q.ans_bn)}</div></div>
+  </div>`).join('');
+ document.getElementById('assessContainer').innerHTML=`
+ <div class="assess-panel" style="text-align:center">
+  <h3>${timeUp?'⏰ সময় শেষ! ':''}🎯 Sample Assessment-এর ফলাফল</h3>
+  <div class="score-circle"><b>${st.score}/${total}</b><span>${pct}%</span></div>
+  <p style="font-weight:600">${msg}</p>
+  <div class="assess-actions" style="justify-content:center">
+   <button class="btn-primary" onclick="assessState=null;renderAssessSetup()">🔄 আবার পরীক্ষা দিন</button>
+   <button class="btn-ghost" onclick="switchMainTab('qna')">📚 প্রশ্ন পড়তে ফিরুন</button>
+  </div>
+  <h4 class="steps-title" style="text-align:left">📋 উত্তর Review</h4>
+  ${review}
+ </div>`;
+ assessState=null;
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+
 window.onload=init;
 </script>
 </body>
